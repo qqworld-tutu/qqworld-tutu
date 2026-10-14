@@ -17,7 +17,7 @@ Here are some ideas to get you started:
 
 I'm Quan Chen, an undergraduate at Peking University. I major in Mathematics and have a doble major in Computer Science.
 
-I'm currently interested in trustworthy LLM and reasoning in LLM.
+I'm currently interested in LLM post training. Now I am an intern @ Minimax.
 
 Here is my [blog](https://www.chenquan-tutu.top/).
 
